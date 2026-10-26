@@ -79,6 +79,9 @@
   <data name="Ribbon_Button_PastePlainText" xml:space="preserve">
     <value>仅粘贴文本</value>
   </data>
+  <data name="Ribbon_Button_GenerateTotp" xml:space="preserve">
+    <value>2FA 验证码</value>
+  </data>
   <data name="Ribbon_Button_DebugConvert" xml:space="preserve">
     <value>调试转换</value>
   </data>
@@ -206,6 +209,21 @@
   </data>
   <data name="Message_Error_PastePlainText" xml:space="preserve">
     <value>无法将剪贴板文本粘贴到 OneNote。</value>
+  </data>
+  <data name="Totp_Title" xml:space="preserve">
+    <value>临时验证码</value>
+  </data>
+  <data name="Totp_NoSelection" xml:space="preserve">
+    <value>请先在 OneNote 中选中 Base32 密钥或 otpauth://totp 链接。</value>
+  </data>
+  <data name="Totp_Result" xml:space="preserve">
+    <value>验证码：{0}&#xA;已复制到剪贴板&#xA;剩余有效时间：{1} 秒</value>
+  </data>
+  <data name="Totp_InvalidInput" xml:space="preserve">
+    <value>选中的内容无法生成验证码：{0}</value>
+  </data>
+  <data name="Totp_GenerationFailed" xml:space="preserve">
+    <value>生成验证码时发生错误：{0}</value>
   </data>
   <data name="Debug_Title" xml:space="preserve">
     <value>调试工具</value>

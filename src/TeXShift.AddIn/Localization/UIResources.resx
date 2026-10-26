@@ -79,6 +79,9 @@
   <data name="Ribbon_Button_PastePlainText" xml:space="preserve">
     <value>Paste Text Only</value>
   </data>
+  <data name="Ribbon_Button_GenerateTotp" xml:space="preserve">
+    <value>2FA Code</value>
+  </data>
   <data name="Ribbon_Button_DebugConvert" xml:space="preserve">
     <value>Debug Convert</value>
   </data>
@@ -192,6 +195,21 @@
   </data>
   <data name="Message_Error_PastePlainText" xml:space="preserve">
     <value>Could not paste clipboard text into OneNote.</value>
+  </data>
+  <data name="Totp_Title" xml:space="preserve">
+    <value>Temporary Verification Code</value>
+  </data>
+  <data name="Totp_NoSelection" xml:space="preserve">
+    <value>Select a Base32 secret or an otpauth://totp URI in OneNote first.</value>
+  </data>
+  <data name="Totp_Result" xml:space="preserve">
+    <value>Code: {0}&#xA;Copied to clipboard&#xA;Time remaining: {1} seconds</value>
+  </data>
+  <data name="Totp_InvalidInput" xml:space="preserve">
+    <value>The selected content cannot generate a code: {0}</value>
+  </data>
+  <data name="Totp_GenerationFailed" xml:space="preserve">
+    <value>An error occurred while generating the code: {0}</value>
   </data>
   <data name="Debug_Title" xml:space="preserve">
     <value>Debug Tools</value>

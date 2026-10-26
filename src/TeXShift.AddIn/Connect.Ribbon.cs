@@ -23,6 +23,7 @@ namespace TeXShift.AddIn
                 ["btnSilentConvert"] = "Ribbon_Button_Convert",
                 ["btnReverseConvert"] = "Ribbon_Button_ReverseConvert",
                 ["btnPastePlainText"] = "Ribbon_Button_PastePlainText",
+                ["btnGenerateTotp"] = "Ribbon_Button_GenerateTotp",
                 ["btnDebugConvert"] = "Ribbon_Button_DebugConvert",
                 ["btnDebugReverseConvert"] = "Ribbon_Button_DebugReverseConvert",
                 ["btnDebugXml"] = "Ribbon_Button_SavePageXml",

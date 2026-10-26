@@ -19,6 +19,11 @@
                             size="large"
                             onAction="OnPastePlainTextButtonClick"
                             imageMso="Paste" />
+                    <button id="btnGenerateTotp"
+                            getLabel="GetButtonLabel"
+                            size="large"
+                            onAction="OnGenerateTotpButtonClick"
+                            imageMso="ProtectDocument" />
                 </group>
                 <group id="grpDebugTools" getLabel="GetGroupLabel" getVisible="GetDebugGroupVisible">
                     <button id="btnDebugConvert"
