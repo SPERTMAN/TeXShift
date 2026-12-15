@@ -239,7 +239,7 @@ function Write-PayloadManifest {
 }
 
 function Invoke-Stage {
-    $outputRoot = Join-Path $RepoRoot "src\TeXShift.AddIn\bin\x64\$Configuration\net48"
+    $outputRoot = Join-Path $RepoRoot "src\TeXShift.AddIn\bin\x64\$Configuration\net481"
     if (-not (Test-Path -LiteralPath $outputRoot -PathType Container)) {
         throw "AddIn output not found: $outputRoot"
     }
